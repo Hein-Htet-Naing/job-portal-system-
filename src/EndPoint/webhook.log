@@ -1,0 +1,469 @@
+{
+    "id": "cs_test_a1FVEgk4E6ZyiM21Pw9EHjUoOy6UjLJR2m2kyEEfptyldWGCVgBWsOjFnN",
+    "object": "checkout.session",
+    "adaptive_pricing": {
+        "enabled": false
+    },
+    "after_expiration": null,
+    "allow_promotion_codes": null,
+    "amount_subtotal": 4900,
+    "amount_total": 4900,
+    "automatic_tax": {
+        "enabled": false,
+        "liability": null,
+        "provider": null,
+        "status": null
+    },
+    "billing_address_collection": null,
+    "branding_settings": {
+        "background_color": "#ffffff",
+        "border_style": "rounded",
+        "button_color": "#0074d4",
+        "display_name": "Job Seeking sandbox",
+        "font_family": "default",
+        "icon": null,
+        "logo": null
+    },
+    "cancel_url": "http:\/\/localhost\/jobSeeker\/View\/subscription.php",
+    "client_reference_id": null,
+    "client_secret": null,
+    "collected_information": {
+        "business_name": null,
+        "individual_name": null,
+        "shipping_details": null
+    },
+    "consent": null,
+    "consent_collection": null,
+    "created": 1768657920,
+    "currency": "usd",
+    "currency_conversion": null,
+    "custom_fields": [],
+    "custom_text": {
+        "after_submit": null,
+        "shipping_address": null,
+        "submit": null,
+        "terms_of_service_acceptance": null
+    },
+    "customer": "cus_ToCLzU8iAcOT2d",
+    "customer_account": null,
+    "customer_creation": "always",
+    "customer_details": {
+        "address": {
+            "city": null,
+            "country": "TH",
+            "line1": null,
+            "line2": null,
+            "postal_code": null,
+            "state": null
+        },
+        "business_name": null,
+        "email": "companythree@gmail.com",
+        "individual_name": null,
+        "name": "Myint",
+        "phone": null,
+        "tax_exempt": "none",
+        "tax_ids": []
+    },
+    "customer_email": null,
+    "discounts": [],
+    "expires_at": 1768744320,
+    "invoice": "in_1SqZwq0MfuEgNbsoL0yMQGnc",
+    "invoice_creation": null,
+    "livemode": false,
+    "locale": null,
+    "metadata": [],
+    "mode": "subscription",
+    "origin_context": null,
+    "payment_intent": null,
+    "payment_link": null,
+    "payment_method_collection": "always",
+    "payment_method_configuration_details": null,
+    "payment_method_options": {
+        "card": {
+            "request_three_d_secure": "automatic"
+        }
+    },
+    "payment_method_types": [
+        "card"
+    ],
+    "payment_status": "paid",
+    "permissions": null,
+    "phone_number_collection": {
+        "enabled": false
+    },
+    "recovered_from": null,
+    "saved_payment_method_options": {
+        "allow_redisplay_filters": [
+            "always"
+        ],
+        "payment_method_remove": "disabled",
+        "payment_method_save": null
+    },
+    "setup_intent": null,
+    "shipping_address_collection": null,
+    "shipping_cost": null,
+    "shipping_options": [],
+    "status": "complete",
+    "submit_type": null,
+    "subscription": "sub_1SqZws0MfuEgNbsovKZb8k1L",
+    "success_url": "http:\/\/localhost\/jobSeeker\/View\/Company\/companyDashboard.php?session_id={CHECKOUT_SESSION_ID}",
+    "total_details": {
+        "amount_discount": 0,
+        "amount_shipping": 0,
+        "amount_tax": 0
+    },
+    "ui_mode": "hosted",
+    "url": null,
+    "wallet_options": null
+}{
+    "id": "cs_test_a1CvRH6HDYTVCrzSt3jRBMZjgJy8U1ZTq3Ub2mfxqVG8msVSMjuHzSDqyV",
+    "object": "checkout.session",
+    "adaptive_pricing": {
+        "enabled": false
+    },
+    "after_expiration": null,
+    "allow_promotion_codes": null,
+    "amount_subtotal": 4900,
+    "amount_total": 4900,
+    "automatic_tax": {
+        "enabled": false,
+        "liability": null,
+        "provider": null,
+        "status": null
+    },
+    "billing_address_collection": null,
+    "branding_settings": {
+        "background_color": "#ffffff",
+        "border_style": "rounded",
+        "button_color": "#0074d4",
+        "display_name": "Job Seeking sandbox",
+        "font_family": "default",
+        "icon": null,
+        "logo": null
+    },
+    "cancel_url": "http:\/\/localhost\/jobSeeker\/View\/subscription.php",
+    "client_reference_id": null,
+    "client_secret": null,
+    "collected_information": {
+        "business_name": null,
+        "individual_name": null,
+        "shipping_details": null
+    },
+    "consent": null,
+    "consent_collection": null,
+    "created": 1768662725,
+    "currency": "usd",
+    "currency_conversion": null,
+    "custom_fields": [],
+    "custom_text": {
+        "after_submit": null,
+        "shipping_address": null,
+        "submit": null,
+        "terms_of_service_acceptance": null
+    },
+    "customer": "cus_ToDbmLMqmUGJfI",
+    "customer_account": null,
+    "customer_creation": "always",
+    "customer_details": {
+        "address": {
+            "city": null,
+            "country": "TH",
+            "line1": null,
+            "line2": null,
+            "postal_code": null,
+            "state": null
+        },
+        "business_name": null,
+        "email": "companythree@gmail.com",
+        "individual_name": null,
+        "name": "Myint",
+        "phone": null,
+        "tax_exempt": "none",
+        "tax_ids": []
+    },
+    "customer_email": null,
+    "discounts": [],
+    "expires_at": 1768749125,
+    "invoice": "in_1SqbAl0MfuEgNbsoFYJRcTO5",
+    "invoice_creation": null,
+    "livemode": false,
+    "locale": null,
+    "metadata": [],
+    "mode": "subscription",
+    "origin_context": null,
+    "payment_intent": null,
+    "payment_link": null,
+    "payment_method_collection": "always",
+    "payment_method_configuration_details": null,
+    "payment_method_options": {
+        "card": {
+            "request_three_d_secure": "automatic"
+        }
+    },
+    "payment_method_types": [
+        "card"
+    ],
+    "payment_status": "paid",
+    "permissions": null,
+    "phone_number_collection": {
+        "enabled": false
+    },
+    "recovered_from": null,
+    "saved_payment_method_options": {
+        "allow_redisplay_filters": [
+            "always"
+        ],
+        "payment_method_remove": "disabled",
+        "payment_method_save": null
+    },
+    "setup_intent": null,
+    "shipping_address_collection": null,
+    "shipping_cost": null,
+    "shipping_options": [],
+    "status": "complete",
+    "submit_type": null,
+    "subscription": "sub_1SqbAn0MfuEgNbsoc29V4mlH",
+    "success_url": "http:\/\/localhost\/jobSeeker\/View\/Company\/companyDashboard.php?session_id={CHECKOUT_SESSION_ID}",
+    "total_details": {
+        "amount_discount": 0,
+        "amount_shipping": 0,
+        "amount_tax": 0
+    },
+    "ui_mode": "hosted",
+    "url": null,
+    "wallet_options": null
+}{
+    "id": "cs_test_a19eRugmAnWeBoIfxuiAjJORYhVlbMecoq7h6DKBU8OUETHVReWbZjouAK",
+    "object": "checkout.session",
+    "adaptive_pricing": {
+        "enabled": false
+    },
+    "after_expiration": null,
+    "allow_promotion_codes": null,
+    "amount_subtotal": 4900,
+    "amount_total": 4900,
+    "automatic_tax": {
+        "enabled": false,
+        "liability": null,
+        "provider": null,
+        "status": null
+    },
+    "billing_address_collection": null,
+    "branding_settings": {
+        "background_color": "#ffffff",
+        "border_style": "rounded",
+        "button_color": "#0074d4",
+        "display_name": "Job Seeking sandbox",
+        "font_family": "default",
+        "icon": null,
+        "logo": null
+    },
+    "cancel_url": "http:\/\/localhost\/jobSeeker\/View\/subscription.php",
+    "client_reference_id": null,
+    "client_secret": null,
+    "collected_information": {
+        "business_name": null,
+        "individual_name": null,
+        "shipping_details": null
+    },
+    "consent": null,
+    "consent_collection": null,
+    "created": 1768664699,
+    "currency": "usd",
+    "currency_conversion": null,
+    "custom_fields": [],
+    "custom_text": {
+        "after_submit": null,
+        "shipping_address": null,
+        "submit": null,
+        "terms_of_service_acceptance": null
+    },
+    "customer": "cus_ToE8qGS2c22XYC",
+    "customer_account": null,
+    "customer_creation": "always",
+    "customer_details": {
+        "address": {
+            "city": null,
+            "country": "TH",
+            "line1": null,
+            "line2": null,
+            "postal_code": null,
+            "state": null
+        },
+        "business_name": null,
+        "email": "companythree@gmail.com",
+        "individual_name": null,
+        "name": "Myint",
+        "phone": null,
+        "tax_exempt": "none",
+        "tax_ids": []
+    },
+    "customer_email": null,
+    "discounts": [],
+    "expires_at": 1768751098,
+    "invoice": "in_1SqbgW0MfuEgNbsoG1Zdy6zd",
+    "invoice_creation": null,
+    "livemode": false,
+    "locale": null,
+    "metadata": [],
+    "mode": "subscription",
+    "origin_context": null,
+    "payment_intent": null,
+    "payment_link": null,
+    "payment_method_collection": "always",
+    "payment_method_configuration_details": null,
+    "payment_method_options": {
+        "card": {
+            "request_three_d_secure": "automatic"
+        }
+    },
+    "payment_method_types": [
+        "card"
+    ],
+    "payment_status": "paid",
+    "permissions": null,
+    "phone_number_collection": {
+        "enabled": false
+    },
+    "recovered_from": null,
+    "saved_payment_method_options": {
+        "allow_redisplay_filters": [
+            "always"
+        ],
+        "payment_method_remove": "disabled",
+        "payment_method_save": null
+    },
+    "setup_intent": null,
+    "shipping_address_collection": null,
+    "shipping_cost": null,
+    "shipping_options": [],
+    "status": "complete",
+    "submit_type": null,
+    "subscription": "sub_1SqbgY0MfuEgNbsoDEOXQhHX",
+    "success_url": "http:\/\/localhost\/jobSeeker\/View\/Company\/companyDashboard.php?session_id={CHECKOUT_SESSION_ID}",
+    "total_details": {
+        "amount_discount": 0,
+        "amount_shipping": 0,
+        "amount_tax": 0
+    },
+    "ui_mode": "hosted",
+    "url": null,
+    "wallet_options": null
+}{
+    "id": "cs_test_a1iPdIEnRiKiikAxbxoImWsveaVlGFoFPVxL8RJshHUsLFHGyS8vE1LhRC",
+    "object": "checkout.session",
+    "adaptive_pricing": {
+        "enabled": false
+    },
+    "after_expiration": null,
+    "allow_promotion_codes": null,
+    "amount_subtotal": 9900,
+    "amount_total": 9900,
+    "automatic_tax": {
+        "enabled": false,
+        "liability": null,
+        "provider": null,
+        "status": null
+    },
+    "billing_address_collection": null,
+    "branding_settings": {
+        "background_color": "#ffffff",
+        "border_style": "rounded",
+        "button_color": "#0074d4",
+        "display_name": "Job Seeking sandbox",
+        "font_family": "default",
+        "icon": null,
+        "logo": null
+    },
+    "cancel_url": "http:\/\/localhost\/jobSeeker\/View\/subscription.php",
+    "client_reference_id": null,
+    "client_secret": null,
+    "collected_information": {
+        "business_name": null,
+        "individual_name": null,
+        "shipping_details": null
+    },
+    "consent": null,
+    "consent_collection": null,
+    "created": 1768665214,
+    "currency": "usd",
+    "currency_conversion": null,
+    "custom_fields": [],
+    "custom_text": {
+        "after_submit": null,
+        "shipping_address": null,
+        "submit": null,
+        "terms_of_service_acceptance": null
+    },
+    "customer": "cus_ToEHFBHtGu6n1E",
+    "customer_account": null,
+    "customer_creation": "always",
+    "customer_details": {
+        "address": {
+            "city": null,
+            "country": "TH",
+            "line1": null,
+            "line2": null,
+            "postal_code": null,
+            "state": null
+        },
+        "business_name": null,
+        "email": "companythree@gmail.com",
+        "individual_name": null,
+        "name": "Myint",
+        "phone": null,
+        "tax_exempt": "none",
+        "tax_ids": []
+    },
+    "customer_email": null,
+    "discounts": [],
+    "expires_at": 1768751614,
+    "invoice": "in_1Sqboq0MfuEgNbsoXIi8uZPu",
+    "invoice_creation": null,
+    "livemode": false,
+    "locale": null,
+    "metadata": [],
+    "mode": "subscription",
+    "origin_context": null,
+    "payment_intent": null,
+    "payment_link": null,
+    "payment_method_collection": "always",
+    "payment_method_configuration_details": null,
+    "payment_method_options": {
+        "card": {
+            "request_three_d_secure": "automatic"
+        }
+    },
+    "payment_method_types": [
+        "card"
+    ],
+    "payment_status": "paid",
+    "permissions": null,
+    "phone_number_collection": {
+        "enabled": false
+    },
+    "recovered_from": null,
+    "saved_payment_method_options": {
+        "allow_redisplay_filters": [
+            "always"
+        ],
+        "payment_method_remove": "disabled",
+        "payment_method_save": null
+    },
+    "setup_intent": null,
+    "shipping_address_collection": null,
+    "shipping_cost": null,
+    "shipping_options": [],
+    "status": "complete",
+    "submit_type": null,
+    "subscription": "sub_1Sqbos0MfuEgNbsoGDvo4vTl",
+    "success_url": "http:\/\/localhost\/jobSeeker\/View\/Company\/companyDashboard.php?session_id={CHECKOUT_SESSION_ID}",
+    "total_details": {
+        "amount_discount": 0,
+        "amount_shipping": 0,
+        "amount_tax": 0
+    },
+    "ui_mode": "hosted",
+    "url": null,
+    "wallet_options": null
+}
