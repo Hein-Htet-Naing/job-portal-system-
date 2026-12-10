@@ -7,11 +7,20 @@ use PDOException;
 
 class Database
 {
-      private  $host = "localhost";
-      private $user = "root";
-      private $password = "";
-      private $dbname = "job_seeking";
+      private  $host;
+      private $user;
+      private $password;
+      private $dbname;
       private $pdo;
+
+      public function __construct()
+      {
+            $this->host = getenv('DB_HOST') ?: 'localhost';
+            $this->user = getenv('DB_USER') ?: 'root';
+            $this->password = getenv('DB_PASSWORD') ?: '';
+            $this->dbname = getenv('DB_NAME') ?: 'job_seeking';
+      }
+
 
       protected function connect()
       {
