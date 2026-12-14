@@ -2,7 +2,7 @@ Job Portal System
 
 A full-stack job portal application that connects job seekers with companies. The platform allows job seekers to explore job opportunities and submit applications, while companies can manage job postings and track applications. System administrators oversee platform activities, including company verification and job approval.
 
-Live Demo: https://job-portal-system-rouge.vercel.app/
+
 
 Features
 
@@ -61,35 +61,29 @@ Category
 
 Technologies
 
-Frontend
+Frontend: HTML, CSS, JavaScript, Tailwind CSS
 
-HTML, CSS, JavaScript, Tailwind CSS
+Backend: PHP
 
-Backend
+Database: MySQL
 
-PHP
+Database Access: PDO
 
-Database
+Payment Integration: Stripe
 
-MySQL
+Email Service: PHPMailer
 
-Database Access
+Dependency Management: Composer
 
-PDO
+Project Purpose
 
-Payment Integration
+This project was developed to demonstrate practical full-stack web development skills, including user authentication, role-based access control, database management, file uploads, email integration, and third-party payment integration.
 
-Stripe
+Author
 
-Email Service
+Hein Htet Naing
 
-PHPMailer
-
-Dependency Management
-
-Composer
-
-Deployment
+GitHub: https://github.com/Hein-Htet-Naing
 
 Vercel
 Subscription status management.
