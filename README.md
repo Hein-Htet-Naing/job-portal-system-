@@ -1,4 +1,4 @@
-ob Portal System
+Job Portal System
 
 A full-stack job portal application that connects job seekers with companies. The platform allows job seekers to explore job opportunities and submit applications, while companies can manage job postings and track applications. System administrators oversee platform activities, including company verification and job approval.
 
